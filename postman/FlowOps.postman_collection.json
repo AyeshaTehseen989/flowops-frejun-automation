@@ -1,0 +1,12 @@
+{
+  "info": {"name": "FlowOps FreJun Automation API", "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"},
+  "variable": [{"key":"baseUrl","value":"http://127.0.0.1:8000"}],
+  "item": [
+    {"name":"Health check","request":{"method":"GET","url":"{{baseUrl}}/api/health"}},
+    {"name":"Create lead and trigger automation","request":{"method":"POST","header":[{"key":"Content-Type","value":"application/json"}],"body":{"mode":"raw","raw":"{\n  \"name\": \"Priya Nair\",\n  \"email\": \"priya@example.com\",\n  \"company\": \"Northstar Systems\",\n  \"phone\": \"+919876543210\",\n  \"source\": \"Website\",\n  \"notes\": \"Interested in a demo and pricing this week\"\n}"},"url":"{{baseUrl}}/api/leads"}},
+    {"name":"Dashboard stats","request":{"method":"GET","url":"{{baseUrl}}/api/stats"}},
+    {"name":"List leads","request":{"method":"GET","url":"{{baseUrl}}/api/leads"}},
+    {"name":"List calls","request":{"method":"GET","url":"{{baseUrl}}/api/calls"}},
+    {"name":"Execution activity","request":{"method":"GET","url":"{{baseUrl}}/api/activity"}}
+  ]
+}
